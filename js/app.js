@@ -20,13 +20,13 @@ const IMG=[
 ];
 const CATS=[["tea","Herbal teas & mixes",1],["podi","Traditional podis",4],["masala","Authentic masalas",16]];
 const P=[
-["Avarampoo Tea","ஆவாரம்பூ தேநீர்",150,"50g","tea"],["Hibiscus Tea","செம்பருத்தி தேநீர்",140,"50g","tea"],
-["Moringa Soup Mix","முருங்கை சூப் மிக்ஸ்",130,"100g","tea"],["Sathu Maavu","சத்து மாவு",110,"100g","tea"],
-["Pirandai Powder","பிரண்டை பொடி",150,"100g","podi"],["Mudakathan Powder","முடக்கத்தான் பொடி",140,"100g","podi"],
-["Moringa Leaf Powder","முருங்கை இலை பொடி",130,"100g","podi"],["Curry Leaf Powder","கறிவேப்பிலை பொடி",120,"100g","podi"],
-["Sesame Powder","எள்ளு பொடி",130,"100g","podi"],["Paruppu Podi","பருப்பு பொடி",110,"100g","podi"],["Idli Podi","இட்லி பொடி",80,"100g","podi"],
-["Curry Masala","கறி மசாலா",80,"100g","masala"],["Sambar Powder","சாம்பார் பொடி",80,"100g","masala"],["Chicken Masala","சிக்கன் மசாலா",80,"100g","masala"],
-["Chilli Powder","மிளகாய் பொடி",70,"100g","masala"],["Coriander Powder","மல்லி பொடி",70,"100g","masala"],["Turmeric Powder","மஞ்சள் பொடி",70,"100g","masala"]];
+["Avarampoo Tea","ஆவாரம்பூ தேநீர்",150,"50g","tea"],["Hibiscus Tea","செம்பருத்தி தேநீர்",150,"50g","tea"],
+["Moringa Soup Mix","முருங்கை சூப் மிக்ஸ்",150,"100g","tea"],["Sathu Maavu","சத்து மாவு",150,"100g","tea"],
+["Pirandai Powder","பிரண்டை பொடி",150,"100g","podi"],["Mudakathan Powder","முடக்கத்தான் பொடி",150,"100g","podi"],
+["Moringa Leaf Powder","முருங்கை இலை பொடி",150,"100g","podi"],["Curry Leaf Powder","கறிவேப்பிலை பொடி",140,"100g","podi"],
+["Sesame Powder","எள்ளு பொடி",130,"100g","podi"],["Paruppu Podi","பருப்பு பொடி",110,"100g","podi"],["Idli Podi","இட்லி பொடி",100,"100g","podi"],
+["Curry Masala","கறி மசாலா",100,"100g","masala"],["Sambar Powder","சாம்பார் பொடி",100,"100g","masala"],["Chicken Masala","சிக்கன் மசாலா",100,"100g","masala"],
+["Chilli Powder","மிளகாய் பொடி",80,"100g","masala"],["Coriander Powder","மல்லி பொடி",80,"100g","masala"],["Turmeric Powder","மஞ்சள் பொடி",80,"100g","masala"]];
 const q=P.map(()=>0),$=id=>document.getElementById(id);
 const grid=$("grid"),tabs=$("tabs");
 const tabList=[["all","All"],...CATS.map(c=>[c[0],c[1]])];
